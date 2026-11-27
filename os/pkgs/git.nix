@@ -9,8 +9,8 @@
     src = fetchFromGitHub {
       owner = "Thaumy";
       repo = "guthib-desktop";
-      rev = "43ed8e5fbc4fb7bdd3e19ce8447c727dff05908d";
-      hash = "sha256-ThNyHhBo0b4H7NXw582cVPHNndxu9GY/ozWQGTQmHm8=";
+      rev = "06db3dd3106701916b7c701ba3ef58671d26e894";
+      hash = "sha256-g35hg7wcuO4BXtV41ieSoh40kTzbggmOemD90n9YIxo=";
       fetchSubmodules = true;
       postCheckout = "git -C $out rev-parse HEAD > $out/.gitrev";
     };
