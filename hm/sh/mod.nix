@@ -11,6 +11,7 @@ in
   home.packages = [
     (writeBin "yl" etc/yl.sh)
     (writeBin "sv" etc/sv.sh)
+    (writeBin "px" etc/px.sh)
     (writeBin "todo" etc/todo.sh)
     (writeBin "pdif" etc/pdif.sh)
     (writeBin "nix-gc" nix/gc.sh)
