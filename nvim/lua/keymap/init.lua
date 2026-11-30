@@ -364,6 +364,16 @@ map({ 'n', 'x' }, 'ql', function()
   end
   vim_api.nvim_win_set_cursor(0, pos)
 end)
+map({ 'n', 'x' }, 'qe', function()
+  local line = vim_api.nvim_get_current_line()
+
+  local line_len = #line
+  if line_len == 0 then return end
+
+  local pos = vim_api.nvim_win_get_cursor(0)
+  pos[2] = line_len - 1
+  vim_api.nvim_win_set_cursor(0, pos)
+end)
 
 -- quick word L/R
 map({ 'n', 'x' }, '<M-h>', '<S-Left>')
