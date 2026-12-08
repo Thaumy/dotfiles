@@ -53,8 +53,9 @@ let
   # Will be symlinked to the final plugin dir, mainly for plugin dev.
   localPlugins = [
     #{ name = "foo.nvim"; path = "/abs/path"; }
+    { name = "rainbow-delimiters.nvim"; path = "/home/thaumy/fork-repo/rainbow-delimiters.nvim"; }
     #rec {
-    #  name = "coq-goals.nvim";
+    #  name = "rainbow-delimiters.nvim";
     #  path = "/home/thaumy/thaumy-repo/${name}";
     #}
   ];
@@ -88,7 +89,7 @@ in
       nvim-colorizer-lua # color text hl
       todo-comments-nvim # TODOs hl, [deps: plenary-nvim]
       indent-blankline-nvim # indent lines
-      rainbow-delimiters-nvim # colorful delimiters
+      #rainbow-delimiters-nvim # colorful delimiters
 
       # user interfaces
       nvim-bqf # better quickfix
