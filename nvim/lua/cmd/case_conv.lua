@@ -29,12 +29,12 @@ local function case_conv(from, code)
 end
 
 local map = {
-  ['s'] = 0,
-  ['us'] = 1,
-  ['k'] = 2,
-  ['uk'] = 3,
-  ['uc'] = 4,
-  ['lc'] = 5,
+  ['_'] = 0,  -- snake_case
+  ['U_'] = 1, -- UPPER_SNAKE_CASE
+  ['-'] = 2,  -- kebab-case
+  ['U-'] = 3, -- UPPER-KEBAB-CASE
+  ['c'] = 4,  -- camelCase
+  ['C'] = 5,  -- UpperCamelCase
 }
 
 k.map('x', 'co', function()
