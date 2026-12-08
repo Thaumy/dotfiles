@@ -12,6 +12,7 @@ local autocmd = nil
 local function close_expand()
   if expand_win == nil then return end
 
+  vim_api.nvim_clear_autocmds { buf = expand_buf }
   vim_api.nvim_win_close(expand_win, false)
   expand_win = nil
   vim_api.nvim_buf_delete(expand_buf, {})
