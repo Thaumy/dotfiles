@@ -78,6 +78,7 @@ do
   local function close_doc()
     if doc_win == nil then return end
 
+    vim_api.nvim_clear_autocmds { buf = doc_buf }
     vim_api.nvim_win_close(doc_win, false)
     doc_win = nil
     vim_api.nvim_buf_delete(doc_buf, {})

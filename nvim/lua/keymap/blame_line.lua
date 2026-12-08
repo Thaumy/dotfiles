@@ -11,6 +11,7 @@ local autocmd = nil
 local function close_blame()
   if blame_win == nil then return end
 
+  vim_api.nvim_clear_autocmds { buf = blame_buf }
   vim_api.nvim_win_close(blame_win, false)
   blame_win = nil
   vim_api.nvim_buf_delete(blame_buf, {})
