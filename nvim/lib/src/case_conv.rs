@@ -19,12 +19,12 @@ pub unsafe extern "C" fn case_conv(
     let from = unsafe { str::from_utf8_unchecked(from_bytes) };
 
     let to = Box::new(match to_convention {
-        0 => from.to_snake_case(),        // s
-        1 => from.to_shouty_snake_case(), // us
-        2 => from.to_kebab_case(),        // k
-        3 => from.to_shouty_kebab_case(), // uk
-        4 => from.to_upper_camel_case(),  // uc
-        5 => from.to_lower_camel_case(),  // lc
+        0 => from.to_snake_case(),
+        1 => from.to_shouty_snake_case(),
+        2 => from.to_kebab_case(),
+        3 => from.to_shouty_kebab_case(),
+        4 => from.to_lower_camel_case(),
+        5 => from.to_upper_camel_case(),
         _ => return,
     });
 
