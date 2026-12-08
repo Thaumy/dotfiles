@@ -35,8 +35,6 @@ local map = {
   ['uk'] = 3,
   ['uc'] = 4,
   ['lc'] = 5,
-  ['ti'] = 6,
-  ['tr'] = 7,
 }
 
 k.map('x', 'co', function()
