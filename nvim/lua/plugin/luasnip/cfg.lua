@@ -11,6 +11,8 @@ plugin.add_snippets('rust', {
   s('ccf', { t '#[cfg(feature = "', i(0), t '")]' }),
   s('ccnf', { t '#[cfg(not(feature = "', i(0), t '"))]' }),
   s('debug_print', { t 'println!("{:?}",', i(0), t ');' }),
+  s('debug_print2', { t 'println!("{:?}, {:?}",', i(0), t ',);' }),
+  s('debug_print3', { t 'println!("{:?}, {:?}, {:?}",', i(0), t ',,);' }),
 })
 
 plugin.add_snippets('lua', {
