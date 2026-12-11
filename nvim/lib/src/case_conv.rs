@@ -25,8 +25,6 @@ pub unsafe extern "C" fn case_conv(
         3 => from.to_shouty_kebab_case(), // uk
         4 => from.to_upper_camel_case(),  // uc
         5 => from.to_lower_camel_case(),  // lc
-        6 => from.to_title_case(),        // ti
-        7 => from.to_train_case(),        // tr
         _ => return,
     });
 
