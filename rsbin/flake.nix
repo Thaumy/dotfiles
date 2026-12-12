@@ -65,8 +65,8 @@
           (pkgs.fetchFromGitHub {
             owner = "Thaumy";
             repo = "dup-img-finder";
-            rev = "v0.4.0";
-            hash = "sha256-H+NEDmPSfpzzcKRjJeTuNcDq9808en0PORtT5hAWAHc=";
+            rev = "43c4bcff7a8db923dd6cbd8aabf53b9f9d4fc51d";
+            hash = "sha256-fSe8erxUdetVqIT7B6VgAnNTR8y0ZZWJ8Frzlny+ljE=";
           }) "dup-img-finder";
         git-abort = build-pkg ./git-abort "git-abort";
         git-blame-line = build-pkg ./git-blame-line "git-blame-line";
